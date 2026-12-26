@@ -1,79 +1,91 @@
 {
-  "generated": "2025-05-22T00:00:00+00:00",
+  "generated": "2026-12-26T02:41:48.034041+00:00",
   "ticker": [
-    "WNBA 2025 Season Tips Off With Record Viewership Numbers",
-    "Howard University Receives Historic $100M Endowment Gift",
-    "New Orleans City Council Pushes Back on AG Murrill Over Calvin Duncan Clerk Appointment",
-    "Black Entrepreneurs Raise $2.4B in Q1 2025 \u2014 Highest Quarter on Record",
-    "LSU Women's Basketball Signs No. 1 Ranked Recruiting Class Nationally",
-    "Juneteenth Declared Official Paid Holiday in Three More States",
-    "Afrobeats Surpasses K-Pop as Fastest-Growing Genre in Streaming History",
-    "South Carolina WBB and Dawn Staley Land Historic NIL Partnership With Nike"
+    "HBCU coach’s hire prompts feedback from his former boss",
+    "Coco Gauff's HBCU Tennis Scholarship Shows Her Impact Beyond The Court",
+    "HBCU president says working to secure funding is next after PCSA",
+    "Future of St. Augustine's University: Man tasked with future plans for HBCU shares comeback vision",
+    "Deion Sanders backs college sports bill over HBCU funding. Critics fire back",
+    "Year in Review: Top Covers",
+    "Kwanzaa turns 60; Lancaster to celebrate Black culture Sunday with food, music, dance, history",
+    "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
+    "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
+    "KwanzaaMe helps Detroiters celebrate Black heritage all year",
+    "By The Numbers: WNBA Season 30",
+    "Could Denver eventually become home to a WNBA team?",
+    "Denver WNBA Team Hopes After 2025 Expansion Snub",
+    "Olivia Miles Passed on the 2025 WNBA Draft, One Year Later She Went No. 2 to the Lynx",
+    "WNBA’s Landmark 30th Season Delivers Record Growth Across the League",
+    "Culture Vultures: Why K-Pop Is Just Black American Music with Korean Faces",
+    "A Black Holiday Guide To Nashville: Where Music, Culture, And Southern Traditions Meet",
+    "B-Sharp Music Club championed Black artistry, culture in N.O.",
+    "Connecting Black culture, music, and community with the built environment",
+    "Making Opportunity Zones work for Black entrepreneurs"
   ],
   "stories": [
     {
-      "title": "HBCU Athletics Sees 40% Spike in National TV Deals for Fall 2025",
-      "excerpt": "Historic broadcast agreements signal a major shift in how HBCU sports are valued on the national stage.",
-      "link": "#",
-      "date": "May 22, 2025",
+      "title": "HBCU coach’s hire prompts feedback from his former boss",
+      "excerpt": "HBCU coach’s hire prompts feedback from his former boss HBCU Gameday",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeWVXOGs0WUZYUXUyRXE5em1QZ3k4UThVWUh4U1FESmIxcURQZEF0ZHFtN1VxY245RUROMGN1ZHRhbXpKU1l4THMyMUp0bTRLR2FrNS1mT3ctZTdZdTZxUDJiVENUcXhYeU94WS1Xa2dpNnBEUEtCbENGY1FDRDJkeTFua1dWNmdsRFFZRFRnVjViZEo0?oc=5",
+      "date": "Dec 24, 2026",
       "thumbnail": null,
       "tag": "Sports",
       "tagClass": "tag-sports",
       "color": "ev-ph1",
-      "source": "Culture & Pulse"
+      "source": "\"HBCU news\""
     },
     {
-      "title": "AG Liz Murrill vs. New Orleans City Council: What the Calvin Duncan Fight Means for Justice Reform",
-      "excerpt": "The standoff over the clerk appointment has become a flashpoint for criminal justice reform advocates across Louisiana.",
-      "link": "#",
-      "date": "May 21, 2025",
-      "thumbnail": null,
-      "tag": "Community",
-      "tagClass": "tag-community",
-      "color": "ev-ph2",
-      "source": "Culture & Pulse"
-    },
-    {
-      "title": "South Carolina Women's Basketball Lands No. 1 Recruiting Class for Third Straight Year",
-      "excerpt": "Dawn Staley's program continues to set the standard for elite recruiting and championship culture.",
-      "link": "#",
-      "date": "May 20, 2025",
+      "title": "Coco Gauff's HBCU Tennis Scholarship Shows Her Impact Beyond The Court",
+      "excerpt": "Coco Gauff's HBCU Tennis Scholarship Shows Her Impact Beyond The Court Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWd0Qk9kS2hNWDg2VmxlMUdrWkxqUkJtX0FQekpzNndJYzFBWkw5aXRDQXI4RTh3MGJtTXhoMDRWRGw0ZDNyaV9TdjEtZndEejdQTHRIZVdMMVp3eVVfRHdEbW1heldpSE5yU001a3E4Z05pZkhiQlhHbEZ0NmNkbmg5UTR0WTRmNjNyYWd4aHNNU2czc2c?oc=5",
+      "date": "Dec 25, 2026",
       "thumbnail": null,
       "tag": "Sports",
       "tagClass": "tag-sports",
-      "color": "ev-ph3",
-      "source": "Culture & Pulse"
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
     },
     {
-      "title": "Afrobeats Becomes Fastest-Growing Genre in Streaming History, Surpassing K-Pop",
-      "excerpt": "Driven by diaspora audiences and cross-genre fusion, African-rooted music is now a global force reshaping the industry.",
-      "link": "#",
-      "date": "May 19, 2025",
+      "title": "HBCU president says working to secure funding is next after PCSA",
+      "excerpt": "HBCU president says working to secure funding is next after PCSA The State",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Lc1c5Z2NCOFYtOVdjMjd6dmFxaDZvYTJyQ1pBQS1hYWlDck94cDI3aFA0b0dwWlR2cHQzaDlrM0MycHhNQ3Vsay02bGFlbnV6WTQ4TGlSaFd1YUZBb0dCUS1NaTA4ZHphbDdzaHRn?oc=5",
+      "date": "Dec 23, 2026",
       "thumbnail": null,
-      "tag": "Culture",
-      "tagClass": "tag-culture",
-      "color": "ev-ph4",
-      "source": "Culture & Pulse"
+      "tag": "Sports",
+      "tagClass": "tag-sports",
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
+    },
+    {
+      "title": "Future of St. Augustine's University: Man tasked with future plans for HBCU shares comeback vision",
+      "excerpt": "Future of St. Augustine's University: Man tasked with future plans for HBCU shares comeback vision WRAL",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTTFPSXNyZHlJSFRtU0xOTEV3dlJDb0VZZ3JyVE5iSVlJZHFtM3ZCNHRxVUotQmEyUmR1c2tXZ3EtWTllSnB0ZEVob2w1V1lSQnQ5T1RWbktuQlAyeWE0REtGbXhRQ0tKV0tHRTFrY3Vjc2U3SXFocGtod3BqY2x4QWlkZmN2MllpSGs4?oc=5",
+      "date": "Dec 23, 2026",
+      "thumbnail": null,
+      "tag": "Sports",
+      "tagClass": "tag-sports",
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
     }
   ],
   "did_you_know": [
     {
-      "year": "1967",
-      "title": "Thurgood Marshall Nominated to the Supreme Court",
-      "text": "President Lyndon B. Johnson nominated Thurgood Marshall to the U.S. Supreme Court, making him the first African American Justice in the nation's history. Marshall had previously argued Brown v. Board of Education.",
-      "person": "Thurgood Marshall"
+      "year": "1947",
+      "title": "Jackie Robinson Breaks Baseball's Color Line",
+      "text": "Jackie Robinson took the field for the Brooklyn Dodgers, becoming the first Black player in Major League Baseball's modern era.",
+      "person": "Jackie Robinson"
     },
     {
       "year": "1963",
-      "title": "March on Washington \u2014 'I Have a Dream'",
-      "text": "Over 250,000 people gathered at the Lincoln Memorial for the March on Washington, where Dr. Martin Luther King Jr. delivered his historic 'I Have a Dream' speech \u2014 one of the most powerful moments in civil rights history.",
+      "title": "March on Washington",
+      "text": "Over 250,000 people gathered at the Lincoln Memorial where Dr. Martin Luther King Jr. delivered his 'I Have a Dream' speech.",
       "person": "Dr. Martin Luther King Jr."
     },
     {
-      "year": "1947",
-      "title": "Jackie Robinson Breaks Baseball's Color Line",
-      "text": "Jackie Robinson took the field for the Brooklyn Dodgers, becoming the first Black player in Major League Baseball's modern era and permanently changing the face of American sports.",
-      "person": "Jackie Robinson"
+      "year": "1955",
+      "title": "Rosa Parks Refuses to Give Up Her Seat",
+      "text": "Rosa Parks was arrested in Montgomery, Alabama after refusing to give up her bus seat, launching the Montgomery Bus Boycott.",
+      "person": "Rosa Parks"
     }
   ]
 }
