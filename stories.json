@@ -1,79 +1,91 @@
 {
-  "generated": "2025-05-22T00:00:00+00:00",
+  "generated": "2026-12-31T20:48:25.901581+00:00",
   "ticker": [
-    "WNBA 2025 Season Tips Off With Record Viewership Numbers",
-    "Howard University Receives Historic $100M Endowment Gift",
-    "New Orleans City Council Pushes Back on AG Murrill Over Calvin Duncan Clerk Appointment",
-    "Black Entrepreneurs Raise $2.4B in Q1 2025 \u2014 Highest Quarter on Record",
-    "LSU Women's Basketball Signs No. 1 Ranked Recruiting Class Nationally",
-    "Juneteenth Declared Official Paid Holiday in Three More States",
-    "Afrobeats Surpasses K-Pop as Fastest-Growing Genre in Streaming History",
-    "South Carolina WBB and Dawn Staley Land Historic NIL Partnership With Nike"
+    "FBS head coach taps HBCU roots for coaching shakeup",
+    "From the nation’s first HBCU to the fight against child labor, 5 forgotten Philly firsts",
+    "Artificial Intelligence and the Future of HBCU Education - Minnesota Spokesman-Recorder",
+    "HBCU Enrollment Is Booming: How Campus IT Infrastructure Is Keeping Up",
+    "Nation celebrated its 250th. NAACP forum asks what it meant for Black community. | Local News | phillytrib.com",
+    "Black Professional Network of Charlottesville seeks community events for newsletter",
+    "In a small Alabama community, a missing man exposed voters’ deeper fears",
+    "Chelsea Black Community and Chelsea Recreation and Cultural Affairs Host Kwanzaa Celebration",
+    "Indiana Black Expo brings community together for Kwanzaa celebration in South Bend",
+    "WNBA’s Landmark 30th Season Delivers Record Growth Across the League",
+    "WNBA: Finals-Phoenix Mercury at Las Vegas Aces",
+    "Cathy Engelbert Not Happy With ‘False Narrative’ Swirling About The WNBA",
+    "WNBA Commissioner Cathy Engelbert speaks Saturday, July 19, 2025, ahead of the WNBA All-Star Game at Gainbridge Fieldhouse in Indianapolis.",
+    "Kwanzaa turns 60; Lancaster to celebrate Black culture Sunday with food, music, dance, history",
+    "Culture Vultures: Why K-Pop Is Just Black American Music with Korean Faces",
+    "GTA VI’s Black Culture Debate: 5 Influences Named",
+    "A Black Holiday Guide To Nashville: Where Music, Culture, And Southern Traditions Meet",
+    "Photos: New Orleans unveils plans for ONYX Festival, a new Black culture and music festival",
+    "Making Opportunity Zones work for Black entrepreneurs",
+    "BZB Shop ‘Til Ya Drop Celebrates 36 Years of Supporting Black Entrepreneurs"
   ],
   "stories": [
     {
-      "title": "HBCU Athletics Sees 40% Spike in National TV Deals for Fall 2025",
-      "excerpt": "Historic broadcast agreements signal a major shift in how HBCU sports are valued on the national stage.",
-      "link": "#",
-      "date": "May 22, 2025",
+      "title": "FBS head coach taps HBCU roots for coaching shakeup",
+      "excerpt": "FBS head coach taps HBCU roots for coaching shakeup Raleigh News & Observer",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwYjVybldHdVRKY25IM2tTdGVMb2VORXl4MHMyeUV4YjF3MXVlcUNiVEJUX2EzbENOYm04dzNpdklLWjNOSTd2Ump0R2NoaFJiMjFNX3FkS1ZTbnhJbzlpM2JZZEVkUk1NZlVlUXYtWDJKLUk?oc=5",
+      "date": "Dec 31, 2026",
       "thumbnail": null,
       "tag": "Sports",
       "tagClass": "tag-sports",
       "color": "ev-ph1",
-      "source": "Culture & Pulse"
+      "source": "\"HBCU news\""
     },
     {
-      "title": "AG Liz Murrill vs. New Orleans City Council: What the Calvin Duncan Fight Means for Justice Reform",
-      "excerpt": "The standoff over the clerk appointment has become a flashpoint for criminal justice reform advocates across Louisiana.",
-      "link": "#",
-      "date": "May 21, 2025",
-      "thumbnail": null,
-      "tag": "Community",
-      "tagClass": "tag-community",
-      "color": "ev-ph2",
-      "source": "Culture & Pulse"
-    },
-    {
-      "title": "South Carolina Women's Basketball Lands No. 1 Recruiting Class for Third Straight Year",
-      "excerpt": "Dawn Staley's program continues to set the standard for elite recruiting and championship culture.",
-      "link": "#",
-      "date": "May 20, 2025",
+      "title": "From the nation’s first HBCU to the fight against child labor, 5 forgotten Philly firsts",
+      "excerpt": "From the nation’s first HBCU to the fight against child labor, 5 forgotten Philly firsts Inquirer.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOVN3YkJCVVN1SXdncXZIMEF5QzRpTmtfb3RmZ0llZ29qZmtFai04NmJ3eUlTUFZjdUZHdzl6RkNWbWVraFE3YkRrbXNHSHdqV1hLSU9rYml4YnJEYUV4ZERnU3pjUmZMSHRGYWlhd3ZUUFg1Wnpia0lfTWFPU3JkeWJMYWFLUTRsRjZIRXdLOXJVakNKT1B6WVkxYjR6QWtwNHVXRzR5a25VenJoT0FxZlp3?oc=5",
+      "date": "Dec 31, 2026",
       "thumbnail": null,
       "tag": "Sports",
       "tagClass": "tag-sports",
-      "color": "ev-ph3",
-      "source": "Culture & Pulse"
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
     },
     {
-      "title": "Afrobeats Becomes Fastest-Growing Genre in Streaming History, Surpassing K-Pop",
-      "excerpt": "Driven by diaspora audiences and cross-genre fusion, African-rooted music is now a global force reshaping the industry.",
-      "link": "#",
-      "date": "May 19, 2025",
+      "title": "Artificial Intelligence and the Future of HBCU Education - Minnesota Spokesman-Recorder",
+      "excerpt": "Artificial Intelligence and the Future of HBCU Education Minnesota Spokesman-Recorder",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV2RmbXE0ZElMRVlpUDVFTUkwUmVkSTYtazZMSDFyd0FTLTZPLVNSZEUzM2xqWGF2YndHQ3BEcW1seHZVcjkwbDQtMHd0YmNLNjlUQkpLOGFaeE42Mk5XVGZONmxOejNDeXQ4U0tiVlAyZEpNbHJTR0V3RW5PVVNTNmJzVjBSZTVBLXVyZzZn?oc=5",
+      "date": "Dec 31, 2026",
       "thumbnail": null,
-      "tag": "Culture",
-      "tagClass": "tag-culture",
-      "color": "ev-ph4",
-      "source": "Culture & Pulse"
+      "tag": "Sports",
+      "tagClass": "tag-sports",
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
+    },
+    {
+      "title": "HBCU Enrollment Is Booming: How Campus IT Infrastructure Is Keeping Up",
+      "excerpt": "HBCU Enrollment Is Booming: How Campus IT Infrastructure Is Keeping Up EdTech Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcF91d2VHMm5yMHJsZXo5UUg3MUlsaXNEc2g1NW1LMTJLNXUtS18xZGl4dkM0cXF1a0tWZzhyd192dWk4MmlILUV1aGpKNWxZV2hSSXVUWGYyOHV1aVA0aHYwRllVYjRJWDZ1Z0lDeEwyVHlnZV9OU1Azb0kxa3B4cldxVTFnSmNSRjdqd1NRbnRYUjJrR1RGOFVMeGNQNUUwQm40a1luVUpXYXVubFpOd0MwOGs5N1FHclE?oc=5",
+      "date": "Dec 29, 2026",
+      "thumbnail": null,
+      "tag": "Sports",
+      "tagClass": "tag-sports",
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
     }
   ],
   "did_you_know": [
     {
-      "year": "1967",
-      "title": "Thurgood Marshall Nominated to the Supreme Court",
-      "text": "President Lyndon B. Johnson nominated Thurgood Marshall to the U.S. Supreme Court, making him the first African American Justice in the nation's history. Marshall had previously argued Brown v. Board of Education.",
-      "person": "Thurgood Marshall"
+      "year": "1983",
+      "title": "Benjamin Ward is appointed New York City Police Department's first ever African …",
+      "text": "Benjamin Ward is appointed New York City Police Department's first ever African American police commissioner.",
+      "person": "Benjamin Ward"
     },
     {
-      "year": "1963",
-      "title": "March on Washington \u2014 'I Have a Dream'",
-      "text": "Over 250,000 people gathered at the Lincoln Memorial for the March on Washington, where Dr. Martin Luther King Jr. delivered his historic 'I Have a Dream' speech \u2014 one of the most powerful moments in civil rights history.",
-      "person": "Dr. Martin Luther King Jr."
+      "year": "1775",
+      "title": "American Revolutionary War: Battle of Quebec: British forces under General Guy C…",
+      "text": "American Revolutionary War: Battle of Quebec: British forces under General Guy Carleton repulse an attack by Continental Army General Richard Montgomery in a snowstorm.",
+      "person": "American Revolutionary War"
     },
     {
-      "year": "1947",
-      "title": "Jackie Robinson Breaks Baseball's Color Line",
-      "text": "Jackie Robinson took the field for the Brooklyn Dodgers, becoming the first Black player in Major League Baseball's modern era and permanently changing the face of American sports.",
-      "person": "Jackie Robinson"
+      "year": "1863",
+      "title": "Emancipation Proclamation Takes Effect",
+      "text": "President Lincoln's Emancipation Proclamation officially took effect, declaring enslaved people in Confederate states to be free — a turning point that reshaped the Civil War into a war for liberation.",
+      "person": "President Abraham Lincoln"
     }
   ]
 }
