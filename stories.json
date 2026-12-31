@@ -1,79 +1,91 @@
 {
-  "generated": "2025-05-22T00:00:00+00:00",
+  "generated": "2026-12-31T03:14:33.953852+00:00",
   "ticker": [
-    "WNBA 2025 Season Tips Off With Record Viewership Numbers",
-    "Howard University Receives Historic $100M Endowment Gift",
-    "New Orleans City Council Pushes Back on AG Murrill Over Calvin Duncan Clerk Appointment",
-    "Black Entrepreneurs Raise $2.4B in Q1 2025 \u2014 Highest Quarter on Record",
-    "LSU Women's Basketball Signs No. 1 Ranked Recruiting Class Nationally",
-    "Juneteenth Declared Official Paid Holiday in Three More States",
-    "Afrobeats Surpasses K-Pop as Fastest-Growing Genre in Streaming History",
-    "South Carolina WBB and Dawn Staley Land Historic NIL Partnership With Nike"
+    "Senate Passes the HBCU Research Capacity Act",
+    "The Biggest HBCU Sports Stories of 2026: 60 for 60",
+    "HBCU Transfer Portal: What the Feb. 8 Deadline Means",
+    "HBCU legend named first head coach at Virginia high school",
+    "5 Ways HBCUs Are Getting Creative to Survive and Thrive in an Anti-DEI Era",
+    "In a small Alabama community, a missing man exposed voters’ deeper fears",
+    "Indiana Black Expo brings community together for Kwanzaa celebration in South Bend",
+    "After decades of promises, will Portland’s historic Walnut Park block get a new life?",
+    "Kwanzaa celebration brings Black community members together in North Portland",
+    "The country’s first building to be financed, designed, built, and owned by the Black community is the True Reformer Building along U Street NW in Washington, D.C. Designed by the city’s first registered Black architect John And...",
+    "Cathy Engelbert Not Happy With ‘False Narrative’ Swirling About The WNBA",
+    "WNBA’s Landmark 30th Season Delivers Record Growth Across the League",
+    "WNBA Commissioner Cathy Engelbert speaks Saturday, July 19, 2025, ahead of the WNBA All-Star Game at Gainbridge Fieldhouse in Indianapolis.",
+    "Kwanzaa turns 60; Lancaster to celebrate Black culture Sunday with food, music, dance, history",
+    "Culture Vultures: Why K-Pop Is Just Black American Music with Korean Faces",
+    "A Black Holiday Guide To Nashville: Where Music, Culture, And Southern Traditions Meet",
+    "Connecting Black culture, music, and community with the built environment",
+    "B-Sharp Music Club championed Black artistry, culture in N.O.",
+    "Making Opportunity Zones work for Black entrepreneurs",
+    "Why Small Business Saturday Matters For Black Entrepreneurs"
   ],
   "stories": [
     {
-      "title": "HBCU Athletics Sees 40% Spike in National TV Deals for Fall 2025",
-      "excerpt": "Historic broadcast agreements signal a major shift in how HBCU sports are valued on the national stage.",
-      "link": "#",
-      "date": "May 22, 2025",
+      "title": "Senate Passes the HBCU Research Capacity Act",
+      "excerpt": "Senate Passes the HBCU Research Capacity Act The Journal of Blacks in Higher Education",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OSk05UXpLeFJSMDVKUjJ3aUJ4WHNnRVotYmdZa1ktQU52aThqbHdrcWN1aWxGTmQwbVRkc0s5YTR0eDZycVdaZGVpMDZHN0ZSSzZ2YzRNd3FwWlQ0alR4dzR6SzY5OHd2YWVHMzVOZ3drc1VJUDRZcC1B?oc=5",
+      "date": "Dec 30, 2026",
       "thumbnail": null,
       "tag": "Sports",
       "tagClass": "tag-sports",
       "color": "ev-ph1",
-      "source": "Culture & Pulse"
+      "source": "\"HBCU news\""
     },
     {
-      "title": "AG Liz Murrill vs. New Orleans City Council: What the Calvin Duncan Fight Means for Justice Reform",
-      "excerpt": "The standoff over the clerk appointment has become a flashpoint for criminal justice reform advocates across Louisiana.",
-      "link": "#",
-      "date": "May 21, 2025",
-      "thumbnail": null,
-      "tag": "Community",
-      "tagClass": "tag-community",
-      "color": "ev-ph2",
-      "source": "Culture & Pulse"
-    },
-    {
-      "title": "South Carolina Women's Basketball Lands No. 1 Recruiting Class for Third Straight Year",
-      "excerpt": "Dawn Staley's program continues to set the standard for elite recruiting and championship culture.",
-      "link": "#",
-      "date": "May 20, 2025",
+      "title": "The Biggest HBCU Sports Stories of 2026: 60 for 60",
+      "excerpt": "The Biggest HBCU Sports Stories of 2026: 60 for 60 Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONEF3ZDN1UHpCTEZQWFZ1dVdnbE9zMEMyUU53WmJWY2ZIUHVvWEpGT2k3R1UxamVNamd2YnRkSmRaNFlVMHJqZGRzTHh4WnNRVEpzVmhkdDF0T01WUVRyUG9ZRkd3UlFpVmdPM3ZIdl91ekg2dWRTT3lMUzVOckRSSnZ5OV9feDg?oc=5",
+      "date": "Dec 31, 2026",
       "thumbnail": null,
       "tag": "Sports",
       "tagClass": "tag-sports",
-      "color": "ev-ph3",
-      "source": "Culture & Pulse"
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
     },
     {
-      "title": "Afrobeats Becomes Fastest-Growing Genre in Streaming History, Surpassing K-Pop",
-      "excerpt": "Driven by diaspora audiences and cross-genre fusion, African-rooted music is now a global force reshaping the industry.",
-      "link": "#",
-      "date": "May 19, 2025",
+      "title": "HBCU Transfer Portal: What the Feb. 8 Deadline Means",
+      "excerpt": "HBCU Transfer Portal: What the Feb. 8 Deadline Means HBCU Buzz",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yLXhYZThBeHF4VDc2eWtVZjB5NlVsZFRsRzFNeC03RGRXY1o1dzczSThpaXNFR1ZPTzlrSHBtQVlrZVZiTXV6MXFIdjJNRjZOTG0wQUI0VURFamc4dkE?oc=5",
+      "date": "Dec 30, 2026",
       "thumbnail": null,
-      "tag": "Culture",
-      "tagClass": "tag-culture",
-      "color": "ev-ph4",
-      "source": "Culture & Pulse"
+      "tag": "Sports",
+      "tagClass": "tag-sports",
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
+    },
+    {
+      "title": "HBCU legend named first head coach at Virginia high school",
+      "excerpt": "HBCU legend named first head coach at Virginia high school HBCU Gameday",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRFRRODd3dmZwSnZpVW9fQjZWTGhrWkZHMWJLVVhlR1UySWgxdGVXU1EyUDF6YktRaVIwd1RrMUtrT0RTNXIwbnpBandfY21FRjNMM2RLWDNSYUVRSkVtdjNSNC1STTFGM0RZWkRTQjJya1FrblY2cllQQXVtUUhoeGIzVlcwYUpHNkE?oc=5",
+      "date": "Dec 30, 2026",
+      "thumbnail": null,
+      "tag": "Sports",
+      "tagClass": "tag-sports",
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
     }
   ],
   "did_you_know": [
     {
-      "year": "1967",
-      "title": "Thurgood Marshall Nominated to the Supreme Court",
-      "text": "President Lyndon B. Johnson nominated Thurgood Marshall to the U.S. Supreme Court, making him the first African American Justice in the nation's history. Marshall had previously argued Brown v. Board of Education.",
-      "person": "Thurgood Marshall"
+      "year": "1983",
+      "title": "Benjamin Ward is appointed New York City Police Department's first ever African …",
+      "text": "Benjamin Ward is appointed New York City Police Department's first ever African American police commissioner.",
+      "person": "Benjamin Ward"
     },
     {
-      "year": "1963",
-      "title": "March on Washington \u2014 'I Have a Dream'",
-      "text": "Over 250,000 people gathered at the Lincoln Memorial for the March on Washington, where Dr. Martin Luther King Jr. delivered his historic 'I Have a Dream' speech \u2014 one of the most powerful moments in civil rights history.",
-      "person": "Dr. Martin Luther King Jr."
+      "year": "1775",
+      "title": "American Revolutionary War: Battle of Quebec: British forces under General Guy C…",
+      "text": "American Revolutionary War: Battle of Quebec: British forces under General Guy Carleton repulse an attack by Continental Army General Richard Montgomery in a snowstorm.",
+      "person": "American Revolutionary War"
     },
     {
-      "year": "1947",
-      "title": "Jackie Robinson Breaks Baseball's Color Line",
-      "text": "Jackie Robinson took the field for the Brooklyn Dodgers, becoming the first Black player in Major League Baseball's modern era and permanently changing the face of American sports.",
-      "person": "Jackie Robinson"
+      "year": "1863",
+      "title": "Emancipation Proclamation Takes Effect",
+      "text": "President Lincoln's Emancipation Proclamation officially took effect, declaring enslaved people in Confederate states to be free — a turning point that reshaped the Civil War into a war for liberation.",
+      "person": "President Abraham Lincoln"
     }
   ]
 }
