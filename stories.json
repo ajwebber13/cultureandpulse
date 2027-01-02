@@ -1,79 +1,91 @@
 {
-  "generated": "2025-05-22T00:00:00+00:00",
+  "generated": "2027-01-02T02:59:26.156511+00:00",
   "ticker": [
-    "WNBA 2025 Season Tips Off With Record Viewership Numbers",
-    "Howard University Receives Historic $100M Endowment Gift",
-    "New Orleans City Council Pushes Back on AG Murrill Over Calvin Duncan Clerk Appointment",
-    "Black Entrepreneurs Raise $2.4B in Q1 2025 \u2014 Highest Quarter on Record",
-    "LSU Women's Basketball Signs No. 1 Ranked Recruiting Class Nationally",
-    "Juneteenth Declared Official Paid Holiday in Three More States",
-    "Afrobeats Surpasses K-Pop as Fastest-Growing Genre in Streaming History",
-    "South Carolina WBB and Dawn Staley Land Historic NIL Partnership With Nike"
+    "Byron Donalds to Live at FAMU President's House",
+    "From the nation’s first HBCU to the fight against child labor, 5 forgotten Philly firsts",
+    "FBS head coach taps HBCU roots for coaching shakeup",
+    "Toronto Argonauts sign HBCU national championship MVP quarterback",
+    "The Biggest HBCU Sports Stories of 2026: 60 for 60",
+    "What does Malishai Woodbury owe the Black community?",
+    "‘Community is fundamental’: how to inspire young black people to give blood",
+    "Nation celebrated its 250th. NAACP forum asks what it meant for Black community. | Local News | phillytrib.com",
+    "In a small Alabama community, a missing man exposed voters’ deeper fears",
+    "A Black Community in Louisiana Faces a Future Without a Champion in Congress After Redistricting",
+    "WNBA’s Landmark 30th Season Delivers Record Growth Across the League",
+    "WNBA Commissioner Cathy Engelbert speaks Saturday, July 19, 2025, ahead of the WNBA All-Star Game at Gainbridge Fieldhouse in Indianapolis.",
+    "Olivia Miles Passed on the 2025 WNBA Draft, One Year Later She Went No. 2 to the Lynx",
+    "Cathy Engelbert Not Happy With ‘False Narrative’ Swirling About The WNBA",
+    "Kwanzaa turns 60; Lancaster to celebrate Black culture Sunday with food, music, dance, history",
+    "Culture Vultures: Why K-Pop Is Just Black American Music with Korean Faces",
+    "A Black Holiday Guide To Nashville: Where Music, Culture, And Southern Traditions Meet",
+    "GTA VI’s Black Culture Debate: 5 Influences Named",
+    "New Orleans Launches Onyx Festival for Black Culture July 4th",
+    "Making Opportunity Zones work for Black entrepreneurs"
   ],
   "stories": [
     {
-      "title": "HBCU Athletics Sees 40% Spike in National TV Deals for Fall 2025",
-      "excerpt": "Historic broadcast agreements signal a major shift in how HBCU sports are valued on the national stage.",
-      "link": "#",
-      "date": "May 22, 2025",
+      "title": "Byron Donalds to Live at FAMU President's House",
+      "excerpt": "Byron Donalds to Live at FAMU President's House HBCU Buzz",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qMDdMc2tfOGF5RlBnMUhBaFJKVGtXZll4TTAzV1g4TjIzWkV5Q0dKMzliLVJOd2VCUzRoeDJ5QjZkT1BHYlRDR3duNHRSZXQzWlhsYg?oc=5",
+      "date": "Dec 31, 2026",
       "thumbnail": null,
       "tag": "Sports",
       "tagClass": "tag-sports",
       "color": "ev-ph1",
-      "source": "Culture & Pulse"
+      "source": "\"HBCU news\""
     },
     {
-      "title": "AG Liz Murrill vs. New Orleans City Council: What the Calvin Duncan Fight Means for Justice Reform",
-      "excerpt": "The standoff over the clerk appointment has become a flashpoint for criminal justice reform advocates across Louisiana.",
-      "link": "#",
-      "date": "May 21, 2025",
-      "thumbnail": null,
-      "tag": "Community",
-      "tagClass": "tag-community",
-      "color": "ev-ph2",
-      "source": "Culture & Pulse"
-    },
-    {
-      "title": "South Carolina Women's Basketball Lands No. 1 Recruiting Class for Third Straight Year",
-      "excerpt": "Dawn Staley's program continues to set the standard for elite recruiting and championship culture.",
-      "link": "#",
-      "date": "May 20, 2025",
+      "title": "From the nation’s first HBCU to the fight against child labor, 5 forgotten Philly firsts",
+      "excerpt": "From the nation’s first HBCU to the fight against child labor, 5 forgotten Philly firsts Inquirer.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOVN3YkJCVVN1SXdncXZIMEF5QzRpTmtfb3RmZ0llZ29qZmtFai04NmJ3eUlTUFZjdUZHdzl6RkNWbWVraFE3YkRrbXNHSHdqV1hLSU9rYml4YnJEYUV4ZERnU3pjUmZMSHRGYWlhd3ZUUFg1Wnpia0lfTWFPU3JkeWJMYWFLUTRsRjZIRXdLOXJVakNKT1B6WVkxYjR6QWtwNHVXRzR5a25VenJoT0FxZlp3?oc=5",
+      "date": "Dec 31, 2026",
       "thumbnail": null,
       "tag": "Sports",
       "tagClass": "tag-sports",
-      "color": "ev-ph3",
-      "source": "Culture & Pulse"
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
     },
     {
-      "title": "Afrobeats Becomes Fastest-Growing Genre in Streaming History, Surpassing K-Pop",
-      "excerpt": "Driven by diaspora audiences and cross-genre fusion, African-rooted music is now a global force reshaping the industry.",
-      "link": "#",
-      "date": "May 19, 2025",
+      "title": "FBS head coach taps HBCU roots for coaching shakeup",
+      "excerpt": "FBS head coach taps HBCU roots for coaching shakeup Raleigh News & Observer",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwYjVybldHdVRKY25IM2tTdGVMb2VORXl4MHMyeUV4YjF3MXVlcUNiVEJUX2EzbENOYm04dzNpdklLWjNOSTd2Ump0R2NoaFJiMjFNX3FkS1ZTbnhJbzlpM2JZZEVkUk1NZlVlUXYtWDJKLUk?oc=5",
+      "date": "Dec 31, 2026",
       "thumbnail": null,
-      "tag": "Culture",
-      "tagClass": "tag-culture",
-      "color": "ev-ph4",
-      "source": "Culture & Pulse"
+      "tag": "Sports",
+      "tagClass": "tag-sports",
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
+    },
+    {
+      "title": "Toronto Argonauts sign HBCU national championship MVP quarterback",
+      "excerpt": "Toronto Argonauts sign HBCU national championship MVP quarterback 3DownNation",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWmN5WjF5NDFOOFBlcWlIazRVSFZCVnVKbmJrX0FEZG5ab3VmREllODFKNGstMTByMmN6WFlQaXVxTmxvM1N1eHRBN2hUNFZOQXZrdmlkeGRQX0ZPYVFNVlR6TG9ybzdzQk90ZFNVb3p6bnBpZ0FYWjZQeFRSYnRSQ2ppajhCcFh0NHotUHRjWUd3RGlJNUlfcDFrUXI0aVdaTXpv?oc=5",
+      "date": "Dec 31, 2026",
+      "thumbnail": null,
+      "tag": "Sports",
+      "tagClass": "tag-sports",
+      "color": "ev-ph1",
+      "source": "\"HBCU news\""
     }
   ],
   "did_you_know": [
     {
-      "year": "1967",
-      "title": "Thurgood Marshall Nominated to the Supreme Court",
-      "text": "President Lyndon B. Johnson nominated Thurgood Marshall to the U.S. Supreme Court, making him the first African American Justice in the nation's history. Marshall had previously argued Brown v. Board of Education.",
-      "person": "Thurgood Marshall"
+      "year": "1991",
+      "title": "Sharon Pratt Dixon becomes the first African American woman mayor of a major cit…",
+      "text": "Sharon Pratt Dixon becomes the first African American woman mayor of a major city and first woman Mayor of the District of Columbia.",
+      "person": "Sharon Pratt"
     },
     {
-      "year": "1963",
-      "title": "March on Washington \u2014 'I Have a Dream'",
-      "text": "Over 250,000 people gathered at the Lincoln Memorial for the March on Washington, where Dr. Martin Luther King Jr. delivered his historic 'I Have a Dream' speech \u2014 one of the most powerful moments in civil rights history.",
-      "person": "Dr. Martin Luther King Jr."
+      "year": "1863",
+      "title": "Emancipation Proclamation Takes Effect",
+      "text": "President Lincoln's Emancipation Proclamation officially took effect, declaring enslaved people in Confederate states to be free — a turning point that reshaped the Civil War into a war for liberation.",
+      "person": "President Abraham Lincoln"
     },
     {
-      "year": "1947",
-      "title": "Jackie Robinson Breaks Baseball's Color Line",
-      "text": "Jackie Robinson took the field for the Brooklyn Dodgers, becoming the first Black player in Major League Baseball's modern era and permanently changing the face of American sports.",
-      "person": "Jackie Robinson"
+      "year": "1804",
+      "title": "Haiti Declares Independence",
+      "text": "Haiti became the first Black republic in the world after a successful slave revolt led by formerly enslaved people, establishing the first nation born from a slave revolution in history.",
+      "person": "Jean-Jacques Dessalines"
     }
   ]
 }
